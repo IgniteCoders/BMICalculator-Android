@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculadora IMC</string>
+
+    <string name="label_height">Altura:</string>
+    <string name="label_weight">Peso:</string>
+    <string name="value_height">%1$d cm</string>
+    <string name="value_weight">%1$d kg</string>
+    <string name="label_bmi">Tu IMC es:</string>
+    <string name="button_calculate">Calcular IMC</string>
+
+    <string name="bmi_under_weight">Bajo peso</string>
+    <string name="bmi_normal">Normal</string>
+    <string name="bmi_overweight">Sobrepeso</string>
+    <string name="bmi_obesity">Obesidad</string>
+    <string name="bmi_obesity_extreme">Obesidad extrema</string>
+
+    <string name="obesity_alert_title">Riesgo de salud</string>
+    <string name="obesity_alert_message">Tu IMC muestra un posible riesgo para la salud. ¿Quieres ver recomendaciones?</string>
+    <string name="obesity_alert_button">Mostrar recomendaciones</string>
+</resources>

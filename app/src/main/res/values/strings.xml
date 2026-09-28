@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BMI Calculator</string>
+
+    <string name="label_height">Height:</string>
+    <string name="label_weight">Weight:</string>
+    <string name="value_height">%1$d cm</string>
+    <string name="value_weight">%1$d kg</string>
+    <string name="label_bmi">Your BMI is:</string>
+
+    <string name="button_calculate">Calculate BMI</string>
+
+    <string name="bmi_under_weight">Under weight</string>
+    <string name="bmi_normal">Normal</string>
+    <string name="bmi_overweight">Overweight</string>
+    <string name="bmi_obesity">Obesity</string>
+    <string name="bmi_obesity_extreme">Extreme obesity</string>
+
+    <string name="obesity_alert_title">Health risk</string>
+    <string name="obesity_alert_message">Your BMI indicates a possible health risk. Do you want to see recommendations?</string>
+    <string name="obesity_alert_button">Show recommendations</string>
+    <string name="obesity_advice_url" translatable="false">https://www.semfyc.es/recursos-ciudadania/guia-practica/36/353</string>
+</resources>

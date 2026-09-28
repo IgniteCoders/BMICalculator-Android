@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BMICalculator</string>
+
+    <string name="label_height">الطول:</string>
+    <string name="label_weight">الوزن:</string>
+    <string name="value_height">%1$d سم</string>
+    <string name="value_weight">%1$d كجم</string>
+
+    <string name="label_bmi">مؤشر كتلة جسمك هو:</string>
+    <string name="button_calculate">احسب مؤشر كتلة الجسم</string>
+
+    <string name="bmi_under_weight">نقص الوزن</string>
+    <string name="bmi_normal">طبيعي</string>
+    <string name="bmi_overweight">زيادة الوزن</string>
+    <string name="bmi_obesity">سمنة</string>
+    <string name="bmi_obesity_extreme">سمنة مفرطة</string>
+
+    <string name="obesity_alert_title">مخاطر صحية</string>
+    <string name="obesity_alert_message">يشير مؤشر كتلة الجسم إلى خطر صحي محتمل. هل تريد رؤية التوصيات؟</string>
+    <string name="obesity_alert_button">عرض التوصيات</string>
+</resources>
